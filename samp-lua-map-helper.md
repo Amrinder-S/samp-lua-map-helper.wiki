@@ -1,6 +1,10 @@
-# samp-lua-map-helper
+# Introduction
 a simple map helper to help you navigate around san andreas. useful for PD/EMS or anyone who wants to learn locations.
 Furure plans: to be able to add custom locations from in game.
+# Installation
+- You need [MoonLoader](https://www.blast.hk/moonloader/files/setup-moonloader-026.exe) and [samp 0.3.7 R1](https://files.sa-mp.com/sa-mp-0.3.7-install.exe), alongwith [https://github.com/cleolibrary/CLEO4/releases/download/v4.4.1/CLEO4.zip](CLEO) and [https://libertycity.net/files/gta-san-andreas/151974-sampfuncs-v.-5.4.1.-final.html](SAMPFUNCS). make a backup of your gta before installing these.
+- [Download the file from here](https://github.com/Amrinder-S/samp-lua-map-helper/releases/download/lua/maphelper.lua)
+- Put it in `Gta San Andreas\MoonLoader` folder (Note: `MOONLOADER` not `MODLOADER`)
 # Commands
 ### /mhelp
 Simply shows the help message.
